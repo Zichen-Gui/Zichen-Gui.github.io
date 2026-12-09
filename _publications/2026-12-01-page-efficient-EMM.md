@@ -7,5 +7,6 @@ permalink: /publication/2026-12-01-page-efficient-EMM
 date: 2026-12-01
 venue: 'Asiacrypt'
 paperurl: 'https://eprint.iacr.org/2025/1621'
+artifacturl: 'https://github.com/Merge-SSE/Merge-SSE'
 #citation: "Francesca Falzon, Zichen Gui, and Michael Reichle. Page-efficient Encrypted Multi-Maps: New Techniques for Optimal Search Bandwidth. In Advances in Cryptology - ASIACRYPT 2026."
 ---
